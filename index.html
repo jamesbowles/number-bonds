@@ -232,8 +232,7 @@ kbd { font-family: var(--font-body); border: 1px solid var(--line); border-botto
     if (kind === 'numicon') {
       var rowsW = Math.ceil(whole / 2);
       w = 2 * u; h = rowsW * u;
-      if (n > 0) svg = numiconPlate(n, 0, h - Math.ceil(n / 2) * u, u);
-      else svg = '<rect x="' + (u*0.1) + '" y="' + (h - u*0.9) + '" width="' + (u*1.8) + '" height="' + (u*0.8) + '" rx="' + (u*0.2) + '" fill="none" stroke="var(--frame)" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>';
+      if (n > 0) svg = numiconPlate(n, 0, h - Math.ceil(n / 2) * u, u); // zero shows nothing, like dots
       return { w: w, h: h, svg: svg };
     }
     var cols = 5, rows = whole > 5 ? 2 : 1;
